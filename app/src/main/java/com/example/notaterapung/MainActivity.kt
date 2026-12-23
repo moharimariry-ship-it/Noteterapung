@@ -111,7 +111,7 @@ class NoteService : Service() {
             text = "≡ Nota"
             textSize = 18f
             setTextColor(Color.BLACK)
-            setPadding(24, 24, 24, 24)
+            setPadding(24, 24, 24, 24); minWidth = (100 * dp).toInt()
         }
 
         val minimize = button("–") {
